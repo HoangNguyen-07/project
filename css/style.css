@@ -1,0 +1,59 @@
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+}
+
+.skip{
+    position:absolute;
+    left:-9999px;
+}
+
+.skip:focus{
+    left:20px;
+    top:20px;
+    background:yellow;
+    padding:10px;
+}
+
+/* Flexbox */
+nav ul{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    list-style:none;
+    background:#333;
+    padding:15px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+}
+
+/* Hover */
+nav a:hover{
+    color:yellow;
+    transform:scale(1.1);
+    transition:.3s;
+}
+
+/* Grid */
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:20px;
+    padding:20px;
+}
+
+/* Box Model */
+img{
+    width:100%;
+    border:3px solid #444;
+    padding:8px;
+    border-radius:15px;
+}
+
+/* nth-child */
+.gallery img:nth-child(even){
+    border-radius:50%;
+}
